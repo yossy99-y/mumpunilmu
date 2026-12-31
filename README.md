@@ -1,23 +1,19 @@
-# Mumpunilmu — Landing Page
+# Mumpunilmu ATK — Katalog Produk
 
-Landing page responsif untuk platform belajar online Mumpunilmu, ditujukan bagi pelajar dan mahasiswa.
+Website katalog sederhana dan responsif untuk memperkenalkan produk alat tulis kantor Mumpunilmu: kertas, lakban, dan lem.
 
 ## Fitur
-- Desain biru-putih, responsif untuk desktop, tablet, dan ponsel.
-- Navigasi sticky dengan menu mobile.
-- Hero section, keunggulan, program belajar, langkah belajar, CTA, dan footer.
-- Animasi reveal saat bagian halaman terlihat.
-- SEO dasar dan metadata.
+- Tampilan biru-putih yang responsif untuk desktop dan ponsel.
+- Katalog tiga kategori produk: kertas, lakban, dan lem.
+- Bagian keunggulan dan ajakan menghubungi penjual.
+- Navigasi mobile dan animasi ringan.
 
 ## Menjalankan lokal
-Tidak memerlukan build tools. Buka `index.html` di browser.
+Buka `index.html` di browser. Tidak memerlukan build tools.
 
-## Publikasi GitHub Pages
-1. Buka **Settings → Pages**.
-2. Pilih **Deploy from a branch**, branch `main`, folder `/ (root)`, lalu Save.
-3. Tunggu proses deployment selesai.
+## GitHub Pages
+Buka **Settings → Pages**, pilih **Deploy from a branch**, branch `main`, folder `/ (root)`, lalu klik **Save**.
 
-## Penyesuaian sebelum publikasi
-- Ganti email `halo@mumpunilmu.id` dengan alamat email resmi.
-- Sesuaikan nama program, deskripsi, dan tautan kontak dengan layanan yang benar-benar tersedia.
-- Angka/progres pada ilustrasi hero adalah elemen visual, bukan klaim statistik pengguna.
+## Sebelum digunakan untuk menerima pesanan
+- Ganti `halo@mumpunilmu.id` di `index.html` dengan email resmi, atau ubah tombol kontak ke WhatsApp menggunakan nomor bisnis yang benar.
+- Tambahkan foto produk, merek, ukuran/varian, harga, dan stok sesuai data sebenarnya.
